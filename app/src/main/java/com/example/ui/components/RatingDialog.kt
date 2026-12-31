@@ -61,7 +61,7 @@ fun RatingDialog(
                 shape = RoundedCornerShape(12.dp),
                 modifier = Modifier.testTag("submit_rating_button")
             ) {
-                Text(if (selectedStars == 5) "Rate 5 Stars ⭐" else "Submit Feedback")
+                Text(if (selectedStars > 0) "Rate on Google Play" else "Submit Feedback")
             }
         },
         dismissButton = {
